@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --bg-color: #f0f4f8;
+    --text-color: #333;
+    --header-color: #2c3e50;
+    --correct-color: #27ae60;
+    --wrong-color: #c0392b;
+    --box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 800px;
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: var(--box-shadow);
+    text-align: center;
+}
+
+.main-header h1 {
+    color: var(--header-color);
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.main-header p {
+    font-size: 1.2rem;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+}
+
+.screen {
+    width: 100%;
+}
+
+.grid-container {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.class-grid-layout {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-container:not(.class-grid-layout) {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.grid-item {
+    padding: 25px 20px; 
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.grid-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.chapter-item {
+    font-size: 1rem;
+    padding: 15px;
+}
+
+.chapter-item p {
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin: 5px 0 0 0;
+    opacity: 0.9;
+}
+
+/* PERBAIKAN: Style untuk kotak nomor soal */
+#question-number-grid {
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+}
+
+.number-item {
+    padding: 15px;
+    font-size: 1rem;
+}
+
+.back-button, #next-question-button, #home-button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--header-color);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.back-button:hover, #next-question-button:hover, #home-button:hover {
+    background-color: #34495e;
+}
+
+#home-button {
+    background-color: #7f8c8d;
+}
+#home-button:hover {
+    background-color: #95a5a6;
+}
+
+#question-box {
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    color: white;
+    font-size: 1.3rem;
+}
+
+#question-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+#options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.option-button {
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid;
+    background-color: #fff;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-button:hover:not(:disabled) {
+    transform: scale(1.03);
+}
+
+.option-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+#explanation-box {
+    margin-top: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    border-left: 5px solid;
+}
+
+#explanation-title {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+#explanation-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.explanation-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.grid-item.answered {
+    background-color: #95a5a6 !important; /* Warna abu-abu gelap */
+    opacity: 0.7;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Mencegah efek hover pada soal yang sudah dijawab */
+.grid-item.answered:hover {
+    transform: none;
+    box-shadow: none;
+}
