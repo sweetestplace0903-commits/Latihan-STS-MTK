@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan STS Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <h1>LATIHAN STS BARENG YUK!📝</h1>
+            <p>Cek seberapa siap kamu!🤯</p>
+        </header>
+
+        <main id="class-selection-screen" class="screen">
+            <div id="class-grid" class="grid-container class-grid-layout">
+                </div>
+        </main>
+
+        <main id="chapter-selection-screen" class="screen hidden">
+            <h2 id="chapter-title">Pilih Bab</h2>
+            <div id="chapter-grid" class="grid-container">
+                </div>
+            <button class="back-button" id="back-to-classes-button">Kembali Pilih Kelas</button>
+        </main>
+
+        <main id="question-number-screen" class="screen hidden">
+            <h2 id="question-number-title">Pilih Nomor Soal</h2>
+            <div id="question-number-grid" class="grid-container">
+                </div>
+            <button class="back-button" id="back-to-chapters-button">Kembali Pilih Bab</button>
+        </main>
+
+
+        <main id="quiz-screen" class="screen hidden">
+            <div id="quiz-content">
+                <div id="question-box">
+                    <p id="question-text"></p>
+                    <img id="question-image" src="" alt="Gambar Soal" class="hidden"/>
+                </div>
+                <div id="options-grid">
+                    </div>
+            </div>
+            <div id="explanation-box" class="hidden">
+                <h3 id="explanation-title"></h3>
+                <p id="explanation-text"></p>
+                <div class="explanation-buttons">
+                    <button id="next-question-button">Lanjut</button>
+                    <button id="home-button" class="back-button">Halaman Utama</button>
+                </div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
